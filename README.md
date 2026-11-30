@@ -45,13 +45,27 @@ Agent 3 (Critic) reviews Agent 2's output. If compliance issues are found (e.g.,
 ## 📁 Project Structure
 
 ```
-├── app.py              # Streamlit UI dashboard
-├── agents.py           # 4-agent pipeline + orchestrator
-├── policies.py         # Embedded government welfare policy rulebook
-├── sample_cases.py     # 3 pre-loaded demo cases
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
+├── .streamlit/config.toml  # Light Indian civic-portal theme
+├── app.py                  # 3-tab Streamlit UI (Audit & Appeal, Track, Officer/CSC)
+├── agents.py               # 4-agent pipeline + orchestrator
+├── i18n.py                 # Full English / Hindi UI translations
+├── utils.py                # Notice extraction, audio read-aloud, printable HTML & tracking
+├── policies.py             # Embedded government welfare policy rulebook
+├── sample_cases.py         # 3 pre-loaded demo cases
+├── requirements.txt        # Python dependencies
+└── README.md               # This file
 ```
+
+---
+
+## ✨ Key Civic & Operator Features
+
+- **Light Indian e-Governance Theme**: Warm cream & saffron UI inspired by MyScheme and UMANG, with no mandatory citizen login wall.
+- **Full Bilingual UI (English / हिंदी)**: Instant language toggle across headings, tabs, KPIs, and appeal outputs.
+- **Document / Rejection Notice Extraction**: Upload `.png`, `.jpg`, `.pdf`, or `.txt` notices (or paste text) to auto-extract rejection reasons and mismatches.
+- **Audio Read-Aloud ("Listen to Action Plan")**: Browser speech synthesis in English (`en-IN`) and Hindi (`hi-IN`).
+- **Track Application & Officer / CSC Dashboard**: Look up Application IDs, attach CSC / Jan Seva Kendra operator details, and review/approve or flag escalated grants.
+- **Printable Official Petition**: Downloadable `.html` print-ready petition with checklist and signature/thumbprint block, plus `.txt` export.
 
 ---
 
